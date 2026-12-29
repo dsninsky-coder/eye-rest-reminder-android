@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">护眼休息提醒</string>
+    <string name="status_waiting">距离下次护眼提醒</string>
+    <string name="status_countdown">即将进入护眼提醒</string>
+    <string name="status_locking">护眼休息提醒中</string>
+    <string name="status_snoozed">已延时，稍后继续本轮提醒</string>
+
+    <string name="countdown_title">护眼休息即将开始</string>
+    <string name="countdown_hint">请保存手头工作，稍后进入全屏护眼提醒。</string>
+    <string name="start_now_btn">立即休息</string>
+
+    <string name="lock_title">该让眼睛休息一下了</string>
+    <string name="lock_tip1">看看窗外远处，放松睫状肌 20 秒</string>
+    <string name="lock_tip2">多眨几下眼睛，起身活动一下肩颈</string>
+    <string name="lock_tip3">休息够了再回来，眼睛会感谢你</string>
+    <string name="rest_remaining_label">护眼剩余</string>
+    <string name="unlock_btn">解锁（我知道了）</string>
+    <string name="unlock_short">解锁</string>
+    <string name="snooze_btn_format">延时 %1$d 分钟</string>
+    <string name="snooze_note_format">本轮提醒已延时 %1$d 次，到点后会再次提醒</string>
+    <string name="snoozed_toast_format">已延时 %1$d 分钟，到点后继续本轮护眼提醒</string>
+
+    <string name="main_service_on">后台提醒已开启</string>
+    <string name="main_service_off">后台提醒未开启</string>
+    <string name="main_toggle_on">开启后台提醒</string>
+    <string name="main_toggle_off">停止后台提醒</string>
+    <string name="main_remind_now">立即护眼提醒</string>
+    <string name="main_settings">设置</string>
+    <string name="main_summary_format">工作 %1$d 分钟 · 倒计时 %2$d 秒 · 护眼 %3$d 秒 · 延时 %4$d 分钟</string>
+    <string name="main_hint">保持后台通知开启，才能按时提醒。解锁无需密码。</string>
+
+    <string name="settings_title">设置</string>
+    <string name="auto_start_label">开机自动启动</string>
+    <string name="auto_start_hint">系统限制应用静默自启，开启后请在系统「应用设置」中允许本应用自启动。</string>
+    <string name="open_app_settings">打开应用设置</string>
+    <string name="work_minutes_label">工作时长（分钟，1–240）</string>
+    <string name="countdown_seconds_label">提前倒计时（秒，0–120）</string>
+    <string name="rest_seconds_label">护眼时长（秒，10–600）</string>
+    <string name="snooze_minutes_label">延时时长（分钟，1–120）</string>
+    <string name="settings_tip">提前倒计时设为 0 秒则不弹倒计时窗；护眼时间到点自动解除全屏提醒。</string>
+    <string name="save_btn">保存</string>
+    <string name="cancel_btn">取消</string>
+    <string name="invalid_input">输入超出范围，请检查后重试</string>
+    <string name="saved_toast">设置已保存</string>
+    <string name="notification_permission_hint">请允许通知，以便后台护眼提醒正常运行</string>
+    <string name="back_hint">请点击「解锁」结束护眼提醒</string>
+</resources>
